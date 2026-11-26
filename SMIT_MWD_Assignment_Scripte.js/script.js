@@ -561,56 +561,208 @@
 // Arrays
 // Q1
 
-let empty = [];
-empty[0] = "Hello, World!";
+// let empty = [];
+// empty[0] = "Hello, World!";
 
-// Q2
-let studentNames = [];
-let studentNames = ["Alice", "Bob", "Charlie"];
+// // Q2
+// let emptyTwo= [];
+// let studentNames = ["Alice", "Bob", "Charlie"];
 
-// Q3
+// // Q3
 
-let stringArray = ["apple", "banana", "cherry"];
+// let stringArray = ["apple", "banana", "cherry"];
+// // Q4
+
+// let numberArray = [1, 2, 3, 4, 5];
+// // Q5
+// let booleanArray = [true, false, true];
+// // Q6
+// let mixedArray = ["Hello", 42, true, null];
+// // Q7
+// let qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];
+
+// console.log("Qualifications:\n" + qualifications);
+
+// // Q8
+
+// let studentNames2 = ["Michael", "John", "Tony"];
+
+// let studentScores = [320, 230, 480];
+
+// let studentPercentage = [64, 46, 96];
+
+
+// console.log("Score of " + studentNames2[0] + " " + studentScores[0] + " " + "Parcentage:" + studentPercentage[0] + "%");
+
+
+// console.log("Score of " + studentNames2[1] + " " + studentScores[1] + " " + "Parcentage:" + studentPercentage[1] + "%");
+
+
+// console.log("Score of " + studentNames2[2] + " " + studentScores[2] + " " + "Parcentage:" + studentPercentage[2] + "%");
+
+// // Q9
+// // A
+// let colorNames = ["Red", "Green", "Blue"];
+// console.log(colorNames);
+
+
+// console.log("Updated beginning color names array:", colorNames.unshift());
+
+// // B
+// colorNames.push(colorNames);
+// console.log("Updated end color names array:", colorNames);
+
+// // C
+// let addColorAtIndex = prompt("Enter a color name to add at a specific index:");
+// colorNames.splice(2, 0, colorNames);
+// console.log("Updated center color names array:", addColorAtIndex);
+
+// // D
+// colorNames.shift();
+// console.log("Updated beginning color names array after deletion:", colorNames);
+
+// // E
+// colorNames.pop();
+// console.log("Updated end color names array after deletion:", colorNames);
+
+// // F
+// let deleteIndex = parseInt(prompt("Enter the index of the color to delete:"));
+// colorNames.splice(deleteIndex, 1);
+// console.log("Updated color names array after deletion:", colorNames);
+
+// // G
+// let addColorAtIndex2 = prompt("Enter a color name to add at a specific index:");
+// let indexToAdd = parseInt(prompt("Enter the index to add the color:"));
+// colorNames.splice(indexToAdd, 0, addColorAtIndex2);
+// console.log("Updated color names array after adding at specific index:", colorNames);
+
+// // Q10
+// let studentScores2 = [320, 230, 480, 120];
+// console.log("Scores of Students:", studentScores2);
+// studentScores2.sort()
+// console.log("Ordered Scores of Students:", studentScores2);
+
+// // Q11
+// let cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+// console.log("Cities:", cities);
+// cities.slice(2, 4);
+// console.log("Selected cities" , cities);
+
+// // Q12
+// let arr = ["This", "is", "my", "personal", "array"];
+// console.log(arr);
+// arr.join(" ");
+// console.log("Array as a string:", arr.join(" "));
+
+// // Q13
+// let devices = ["Keyboard", "Mouse", "Printer", "Monitor"];
+// console.log("Devices:", devices);
+// devices.reverse();
+// devices.pop();
+// console.log("Devices in reverse order:", devices);
+
+// // Q14
+// let devices2 = ["Keyboard", "Mouse", "Printer", "Monitor"];
+// console.log("Devices:", devices2);
+// devices2.reverse();
+// devices2.shift();
+// console.log("Devices in reverse order:", devices2);
+
+// // Chapter 17 to 20
+
+// //  Q1
+// let multiDimensionalArray = [
+//     ["John", 85],
+//     ["Alice", 92],
+//     ["Bob", 78]
+// ];
+
+// // Q2
+// let multiDimensionalArray2 = [
+//     [0, 1, 2, 3],
+//     [1, 0, 1, 2],
+//     [2, 1, 0, 1]
+// ];
+
+// console.log(multiDimensionalArray2);
+
+// // Q3
+// for (let i = 0; i <= 10; i++) {
+//     console.log("pakistan");
+// }
+
 // Q4
 
-let numberArray = [1, 2, 3, 4, 5];
-// Q5
-let booleanArray = [true, false, true];
-// Q6
-let mixedArray = ["Hello", 42, true, null];
-// Q7
-let qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];
+// let maltiplicationNum=prompt("Enter a number to show its multiplication table");
+// let length=prompt("Enter length multiplication table");
 
-console.log("Qualifications:\n" + qualifications);
+// for (let i = 1; i <= length; i++) {
+//     console.log(maltiplicationNum + " x " + i + " = " + (maltiplicationNum * i));
+// }
+
+
+// // Q5
+// let fruits = ["apple", "banana", "mango", "orange", "strawberry"];
+// for (let i = 0; i < fruits.length; i++) {
+//     console.log(fruits[i]);
+// }
+
+
+// // Q6
+// // A
+// for (let i = 1; i <= 15; i++) {
+//     console.log("Counting :", i);
+// }
+
+// // B
+
+// for(let i = 10; i >= 1; i--) {
+//     console.log("Reverse Counting :",i);
+// }
+
+// // C
+// for(let i = 0; i<=20; i+=2){
+//     console.log("Even number:", i);
+// }
+
+// // D
+// for(let i = 1; i<=19; i+=2){
+//     console.log("Odd number:", i);
+// }
+
+// // E
+
+// for(let i = 2; i<=20; i+=2){
+//     console.log("Series:", i + "k");
+// }
+
+//  Q7
+let A = ["cake", "apple pie", "cookie", "chips", "patties"];
+let searchItem = prompt("Welcome to ABC Bakery. What do you want to order sir/ma'am?").toLowerCase();
+
+for(let i=0; i< A.length; i++){
+    for(let j=0; j< A[i].length; j++){
+        if(A[i] === searchItem) {
+            console.log(searchItem,"is Available at index " + " " + i + " " + " in our bakery ");
+            break;
+        }else if(A[i] !== searchItem){
+            console.log("We are sorry. " + searchItem + " is not available in our bakery");
+            break;
+        }
+}
+}
 
 // Q8
 
-let studentNames2 = ["Michael", "John", "Tony"];
-
-let studentScores = [320, 230, 480];
-
-let studentPercentage = [64, 46, 96];
-
-
-console.log("Score of " + studentNames2[0] + " " + studentScores[0] + " " + "Parcentage:" + studentPercentage[0] + "%");
-
-
-console.log("Score of " + studentNames2[1] + " " + studentScores[1] + " " + "Parcentage:" + studentPercentage[1] + "%");
-
-
-console.log("Score of " + studentNames2[2] + " " + studentScores[2] + " " + "Parcentage:" + studentPercentage[2] + "%");
+let largestNumber =[24,53,78,91,12];
+console.log("The largest number is:", largestNumber , "the largest number is :", largestNumber[3]);
 
 // Q9
-// A
-let colorNames = prompt9("Enter a color name to add to the beginning of the array:");
-colorNames.unshift(colorNames);
-console.log("Updated beginning color names array:", colorNames);
+let smallestNumber =[24,53,78,91,12];
+console.log("The smallest number is:", smallestNumber , "the smallest number is :", smallestNumber[4]);
 
-// B
-colorNames.push(colorNames);
-console.log("Updated end color names array:", colorNames);
-
-// C
-let addColorAtIndex = prompt("Enter a color name to add at a specific index:");
-colorNames.splice(2, 0, colorNames);
-console.log("Updated center color names array:", addColorAtIndex);
+// Q10
+for(let i=5; i<=100; i+=5){
+    console.log(i);
+    
+}
