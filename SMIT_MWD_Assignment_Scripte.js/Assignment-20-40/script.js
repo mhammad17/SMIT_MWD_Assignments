@@ -224,11 +224,79 @@
 
 // Q8
 
-let secretNumber = Math.floor(Math.random() * 10) + 1;
-let userGuess = prompt("Guess the secret number between 1 and 10");
+// let secretNumber = Math.floor(Math.random() * 10) + 1;
+// let userGuess = prompt("Guess the secret number between 1 and 10");
 
-if (userGuess == secretNumber) {
-    console.log("Congratulations! You guessed the secret number: " + secretNumber);
-} else {
-    console.log("Sorry, the secret number was: " + secretNumber + "your try again!");
-}
+// if (userGuess == secretNumber) {
+//     console.log("Congratulations! You guessed the secret number: " + secretNumber);
+// } else {
+//     console.log("Sorry, the secret number was: " + secretNumber + "your try again!");
+// }
+
+
+// Chater 31-34
+
+// Q1
+
+// let currentDate = new Date();
+// console.log(currentDate);
+
+// let currenttime =  currentDate.getTime();
+// console.log("current time: " + currenttime);
+
+// Q2
+
+// let currentMonth = currentDate.getMonth();
+// alert("Current month: " + (currentMonth + 1));
+
+// Q3
+
+// let currentDay = currentDate.getDay();
+// let days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+// alert("Current day: " + days[currentDay]);
+
+// Q4
+
+// if (currentDay == 6 || currentDay == 0) {
+//     alert("It's Fun day");
+//     console.log("It's a fun day");
+// }
+
+// Q5
+
+// let currentDateOfMonth = currentDate.getDate();
+// if (currentDateOfMonth < 16) {
+//     alert("First fifteen days of the month");
+// }else {
+//     alert("Last days of the month");
+// }
+
+// Q6
+// let currentDateOfMonth = todayDate.getDate();
+// let currentTime = todayDate.getTime();
+// let currentHour = todayDate.getHours();
+// let currentMinute = todayDate.getMinutes();
+// let currentSecond = todayDate.getSeconds();
+
+// console.log("Current Date" , + currentDateOfMonth);
+// console.log("Elapsed milliseconds since january 1 , 1970 :" , + currentTime);
+// console.log("Elapsed minutes since january 1 , 1970 :" , + currentMinute);
+// console.log("Elapsed seconds since january 1 , 1970 :" , + currentSecond);
+
+// Q7
+// let todayDate = new Date();
+// let todayHours = todayDate.getHours();
+
+// if (todayHours >= 12) {
+//     console.log("Current hours: " + todayHours + " " + "it's" +" " + "PM");
+// }else {
+//     console.log("Current hours: " + todayHours + " " + "it's" +" " + "AM");
+// }
+
+// Q8
+
+// new Date (year , month , day , hours , minutes , seconds , milliseconds)
+let laterDate = new Date(2020, 11, 31);
+console.log("Later date: " + laterDate);
+
+// Q9
