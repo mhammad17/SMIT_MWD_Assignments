@@ -296,7 +296,54 @@
 // Q8
 
 // new Date (year , month , day , hours , minutes , seconds , milliseconds)
-let laterDate = new Date(2020, 11, 31);
-console.log("Later date: " + laterDate);
+// let laterDate = new Date(2020, 11, 31);
+// console.log("Later date: " + laterDate);
 
-// Q9
+
+// Chapter 35-38
+
+// Q1
+// function currentDate() {
+//     let currentDate = new Date();
+//     console.log(currentDate);
+// }
+
+// function currentTime() {
+//     let currentDate = new Date();
+//     let currentHour = currentDate.getHours();
+//     let currentMinute = currentDate.getMinutes();
+//     let currentSecond = currentDate.getSeconds();
+//     console.log("Current time: " + currentHour + ":" + currentMinute + ":" + currentSecond);
+// }
+
+// currentDate();
+// currentTime();
+// Q2
+
+// function greetUser(firstName, lastName) {
+//     let fullName = firstName + " " + lastName;
+//     console.log("Hello, " + fullName + "!");
+// }
+
+// greetUser("Bilal", "Khan");
+
+// Q3
+    // function calculateSum(a, b) {
+    //     return a + b;
+    // }
+
+    // console.log("Sum: " + calculateSum(5, 10));
+
+// Q4
+
+function calculateFactorial(num1,num2,operator) {
+    console.log("Number 1: " + num1);
+    console.log("Number 2: " + num2);
+    console.log("Operator: " + operator);
+    console.log("Result: " + eval(num1 + operator + num2));
+    return eval(num1 + operator + num2);
+}
+
+calculateFactorial(5, 3, "+");
+
+// Q5
